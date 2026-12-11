@@ -1,0 +1,16 @@
+{
+  "site": "theindianfineartssociety1932",
+  "originalUrl": "https://theindianfineartssociety1932.com",
+  "originalDomain": "theindianfineartssociety1932.com",
+  "siteType": "single-page",
+  "industry": "classical music & dance society",
+  "fonts": { "logoFont": "Arimo", "allowed": ["Arimo"], "maxFamilies": 1 },
+  "colours": { "brand": ["#7a1420", "#e2b13c"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": { "maxSideMarginPx": 64, "maxSectionPaddingPx": 96, "maxFooterVh": 0.4, "footerFitsWithLastSection": true, "sectionsFitOneScreen": "single-page", "exemptSelectors": [] },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": true, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": { "primary": "#42 Art Deco", "supporting": ["#16 3D / Spatial UI"], "layout": ["#66 One-Page Scrolling Design"], "interaction": ["#72 Scroll-Triggered Animation Design", "image flip", "motion trail"] },
+  "notes": ["User asked explicitly for image flip + motion trail effects (cursor trail allowed, clipped to hero)."]
+}
